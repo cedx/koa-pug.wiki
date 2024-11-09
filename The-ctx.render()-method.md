@@ -1,7 +1,7 @@
 This method lets you render a [Pug](https://pugjs.org) template as a **string** and send it as HTTP response.
 
 ```js
-import {eta} from "@cedx/koa-eta";
+import {pug} from "@cedx/koa-pug";
 import Koa from "koa";
 import {join} from "node:path";
 
