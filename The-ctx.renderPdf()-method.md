@@ -49,7 +49,7 @@ of [all configuration settings](https://pptr.dev/api/puppeteer.puppeteerlaunchop
 supported by the `browser` option.
 
 ## Rendering options
-The `ctx.renderPdf()` method supports the same options as [the `ctx.render()` method](The-ctx.render()-method) (i.e. `async` and `writeResponse`).
+The `ctx.renderPdf()` method supports the same options as [the `ctx.render()` method](The-ctx.render()-method) (i.e. `writeResponse`).
 
 Other options are available to specifically customize the PDF rendering.
 These options are specified in the `ctx.renderPdf()` call and passed directly to the
