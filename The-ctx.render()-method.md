@@ -1,4 +1,4 @@
-This method lets you render an [Eta](https://eta.js.org) template as a **string** and send it as HTTP response.
+This method lets you render a [Pug](https://pugjs.org) template as a **string** and send it as HTTP response.
 
 ```js
 import {eta} from "@cedx/koa-eta";
@@ -34,7 +34,7 @@ render(view: string, locals: object = {}, options: RenderingOptions = {}): Promi
 
 ### **async**: boolean = `false`
 The view templates can use asynchronous expressions (i.e. `await` statements, or `.then()` calls).
-When this happens, you must inform the [Eta](https://eta.js.org) engine to render the template asynchronously
+When this happens, you must inform the [Pug](https://pugjs.org) engine to render the template asynchronously
 by setting the `async` option to `true`.
 
 ```js
