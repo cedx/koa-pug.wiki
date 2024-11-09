@@ -6,7 +6,7 @@ import Koa from "koa";
 import {join} from "node:path";
 
 const app = new Koa;
-eta(app, {views: join(import.meta.dirname, "path/to/view/folder")});
+pug(app, {basedir: join(import.meta.dirname, "path/to/view/folder")});
 
 app.use(ctx => {
   const locals = {message: "Hello World!"};
