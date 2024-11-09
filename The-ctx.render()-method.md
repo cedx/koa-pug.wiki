@@ -32,19 +32,6 @@ render(view: string, locals: object = {}, options: RenderingOptions = {}): Promi
 
 ## Rendering options
 
-### **async**: boolean = `false`
-The view templates can use asynchronous expressions (i.e. `await` statements, or `.then()` calls).
-When this happens, you must inform the [Pug](https://pugjs.org) engine to render the template asynchronously
-by setting the `async` option to `true`.
-
-```js
-// The "view.eta" template contains asynchronous statements.
-app.use(ctx => {
-  const locals = {message: "Hello World!"};
-  return ctx.render("view", locals, {async: true});
-});
-```
-
 ### **writeResponse**: boolean = `true`
 By default, the method will write the rendering result in the body of the HTTP response,
 and set the content type as `html`.
