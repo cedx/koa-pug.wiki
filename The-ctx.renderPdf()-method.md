@@ -1,15 +1,15 @@
-This method lets you render an [Eta](https://eta.js.org) template in HTML format as a **PDF document**
+This method lets you render a [Pug](https://pugjs.org) template in HTML format as a **PDF document**
 and send it as HTTP response.
 Its signature and usage are basically the same as those of [the `ctx.render()` method](The-ctx.render()-method),
 except that it returns a [Buffer](https://nodejs.org/api/buffer.html) instead of a string.
 
 ```js
-import {eta} from "@cedx/koa-eta";
+import {pug} from "@cedx/koa-pug";
 import Koa from "koa";
 import {join} from "node:path";
 
 const app = new Koa;
-eta(app, {views: join(import.meta.dirname, "path/to/view/folder")});
+pug(app, {basedir: join(import.meta.dirname, "path/to/view/folder")});
 
 app.use(ctx => {
   const locals = {message: "Hello World!"};
@@ -31,14 +31,14 @@ Your server must therefore be sufficiently sized to accept such a load.
 > It's not suitable for high-traffic websites! It's preferable to consider setting up a caching system
 > of some kind to avoid having to render the same PDF every time your server receives a request.
 
-The `eta()` function accepts a `browser` option which is an object that is directly passed
+The `pug()` function accepts a `browser` option which is an object that is directly passed
 to the [`PuppeteerNode.launch()`](https://pptr.dev/api/puppeteer.puppeteernode.launch) method
 provided by [Puppeteer](https://pptr.dev).
 For example, use it to customize which browser will be used to render PDF documents.
 
 ```js
 // Use Chrome Canary instead of Chromium.
-eta(app, {
+pug(app, {
   browser: {channel: "chrome-canary"},
   views: join(import.meta.dirname, "path/to/view/folder")
 });
