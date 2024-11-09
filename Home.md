@@ -37,7 +37,7 @@ For more information, visit the pages dedicated to each of them:
 
 ### Options
 The `pug()` function accepts an option object as a second argument.
-These options are directly passed to the `Eta` constructor.
+These options are directly passed to the [Pug](https://pugjs.org) methods.
 
 The most important one is the `basedir` option that let you specify the path of the directory containing your view templates.
 
