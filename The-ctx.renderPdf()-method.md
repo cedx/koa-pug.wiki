@@ -11,9 +11,9 @@ import {join} from "node:path";
 const app = new Koa;
 pug(app, {basedir: join(import.meta.dirname, "path/to/view/folder")});
 
-app.use(ctx => {
+app.use(async ctx => {
   const locals = {message: "Hello World!"};
-  return ctx.renderPdf("view", locals);
+  await ctx.renderPdf("view", locals);
 });
 ```
 
@@ -56,9 +56,9 @@ These options are specified in the `ctx.renderPdf()` call and passed directly to
 [`Page.pdf()`](https://pptr.dev/api/puppeteer.page.pdf) method provided by [Puppeteer](https://pptr.dev).
 
 ```js
-app.use(ctx => {
+app.use(async ctx => {
   const locals = {message: "Hello World!"};
-  return ctx.renderPdf("view", locals, {
+  await ctx.renderPdf("view", locals, {
     format: "A4",
     outline: true
   });
