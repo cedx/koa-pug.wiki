@@ -8,9 +8,9 @@ import {join} from "node:path";
 const app = new Koa;
 pug(app, {basedir: join(import.meta.dirname, "path/to/view/folder")});
 
-app.use(ctx => {
+app.use(async ctx => {
   const locals = {message: "Hello World!"};
-  return ctx.render("view", locals);
+  await ctx.render("view", locals);
 });
 ```
 
