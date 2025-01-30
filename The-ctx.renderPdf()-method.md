@@ -53,7 +53,7 @@ The `ctx.renderPdf()` method supports the same options as [the `ctx.render()` me
 
 Other options are available to specifically customize the PDF rendering.
 These options are specified in the `ctx.renderPdf()` call and passed directly to the
-[`Page.pdf()`](https://pptr.dev/api/puppeteer.page.pdf) method provided by [Puppeteer](https://pptr.dev).
+[`Page.pdf()`](https://playwright.dev/docs/api/class-page#page-pdf) method provided by [Puppeteer](https://pptr.dev).
 
 ```js
 app.use(async ctx => {
@@ -65,6 +65,6 @@ app.use(async ctx => {
 });
 ```
 
-Please refer to the [Puppeteer documentation](https://pptr.dev) for details
-of [all configuration options](https://pptr.dev/api/puppeteer.pdfoptions)
+Please refer to the [Playwright documentation](https://playwright.dev) for details
+of [all configuration options](https://playwright.dev/docs/api/class-page#page-pdf)
 supported by the PDF rendering.
