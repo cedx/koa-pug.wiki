@@ -33,7 +33,7 @@ Your server must therefore be sufficiently sized to accept such a load.
 
 The `pug()` function accepts a `browser` option which is an object that is directly passed
 to the [`PuppeteerNode.launch()`](https://pptr.dev/api/puppeteer.puppeteernode.launch) method
-provided by [Puppeteer](https://pptr.dev).
+provided by [Playwright](https://playwright.dev).
 For example, use it to customize which browser will be used to render PDF documents.
 
 ```js
@@ -44,7 +44,7 @@ pug(app, {
 });
 ```
 
-Please refer to the [Puppeteer documentation](https://pptr.dev) for details
+Please refer to the [Playwright documentation](https://playwright.dev) for details
 of [all configuration settings](https://pptr.dev/api/puppeteer.puppeteerlaunchoptions)
 supported by the `browser` option.
 
