@@ -52,7 +52,7 @@ pug(app, {
 ```
 
 Please refer to the [Playwright documentation](https://playwright.dev) for details
-of [all configuration settings](https://pptr.dev/api/puppeteer.puppeteerlaunchoptions)
+of [all configuration settings](https://playwright.dev/docs/api/class-browsertype#browser-type-launch)
 supported by the `browser` option.
 
 ## Rendering options
@@ -60,7 +60,7 @@ The `ctx.renderPdf()` method supports the same options as [the `ctx.render()` me
 
 Other options are available to specifically customize the PDF rendering.
 These options are specified in the `ctx.renderPdf()` call and passed directly to the
-[`Page.pdf()`](https://playwright.dev/docs/api/class-page#page-pdf) method provided by [Puppeteer](https://pptr.dev).
+[`Page.pdf()`](https://playwright.dev/docs/api/class-page#page-pdf) method provided by [Playwright](https://playwright.dev).
 
 ```js
 app.use(async ctx => {
