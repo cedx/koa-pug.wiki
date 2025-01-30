@@ -44,9 +44,9 @@ provided by [Playwright](https://playwright.dev).
 For example, use it to customize which browser will be used to render PDF documents.
 
 ```js
-// Use Chrome Canary instead of Chromium.
+// Use Microsoft Edge instead of Chromium.
 pug(app, {
-  browser: {channel: "chrome-canary"},
+  browser: {channel: "msedge"},
   views: join(import.meta.dirname, "path/to/view/folder")
 });
 ```
