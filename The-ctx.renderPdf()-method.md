@@ -21,7 +21,7 @@ app.use(async ctx => {
 > The content type of the HTTP response will automatically be set to `application/pdf`.
 
 ## Setup
-To render view templates as PDF documents, this library relies on the [Puppeteer](https://pptr.dev) project
+To render view templates as PDF documents, this library relies on the [Playwright](https://playwright.dev) project
 and the [Chromium](https://www.chromium.org/Home) web browser.
 
 What does this mean? You need to be aware that this rendering method is heavy in terms of memory consumption and CPU usage.
