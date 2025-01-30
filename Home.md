@@ -52,3 +52,6 @@ pug(app, {basedir: directory});
 
 Please refer to the [Pug documentation](https://pugjs.org) for details
 of [all configuration options](https://pugjs.org/api/reference.html).
+
+## See also
+- [API reference](https://cedx.github.io/koa-pug)
