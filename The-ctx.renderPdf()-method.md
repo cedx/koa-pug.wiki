@@ -24,7 +24,14 @@ app.use(async ctx => {
 To render view templates as PDF documents, this library relies on the [Playwright](https://playwright.dev) project
 and the [Chromium](https://www.chromium.org/Home) web browser.
 
-What does this mean? You need to be aware that this rendering method is heavy in terms of memory consumption and CPU usage.
+What does this mean? First of all, you need to make sure that Chromium is correctly installed.
+To do this, run the following command in a terminal:
+
+```shell
+npx playwright install --with-deps chromium
+```
+
+Secondly, you need to be aware that this rendering method is heavy in terms of memory consumption and CPU usage.
 Your server must therefore be sufficiently sized to accept such a load.
 
 > [!CAUTION]
@@ -32,7 +39,7 @@ Your server must therefore be sufficiently sized to accept such a load.
 > of some kind to avoid having to render the same PDF every time your server receives a request.
 
 The `pug()` function accepts a `browser` option which is an object that is directly passed
-to the [`PuppeteerNode.launch()`](https://pptr.dev/api/puppeteer.puppeteernode.launch) method
+to the [`BrowserType.launch()`](https://playwright.dev/docs/api/class-browsertype#browser-type-launch) method
 provided by [Playwright](https://playwright.dev).
 For example, use it to customize which browser will be used to render PDF documents.
 
